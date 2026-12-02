@@ -1,4 +1,4 @@
-import { IsBoolean, IsDecimal, IsInt, IsNumber, IsString, MaxLength, Min } from "class-validator"
+import { IsBoolean, IsInt, IsNumber, IsString, Min } from "class-validator"
 
 export class CreateIcecreamDto {
 
